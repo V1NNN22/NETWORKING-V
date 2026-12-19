@@ -1,0 +1,73 @@
+---
+
+# IEEE 802.1X Port-Based Network Access Control in Networking  
+~
+## Written By: VINOD N. RATHOD.
+~
+
+## What is IEEE 802.1X?
+
+- **Definition:** IEEE 802.1X is a port-based network access control standard that authenticates devices before allowing them to access a protected wired or wireless network.
+- **Purpose:** It prevents unauthorized devices from gaining network access by requiring authentication through an authentication server.
+- **Analogy:** Imagine entering an office building where your identity is verified before the security system allows you through the entrance.
+
+---
+
+## The 4 Core Steps of 802.1X Operation
+
+### 1. Device Connection (Step 1)
+- **Function:** A device connects to a network switch or wireless access point.
+- **Role:** The network access device acts as the **Authenticator**, while the connecting device acts as the **Supplicant**.
+- **Examples:** A laptop connects to an Ethernet switch and requests network access.
+
+---
+
+### 2. Authentication Request (Step 2)
+- **Function:** The authenticator requests authentication information from the supplicant.
+- **Role:** EAP (Extensible Authentication Protocol) carries authentication messages between the supplicant and authenticator.
+- **Examples:** The switch forwards authentication messages from a laptop to an authentication server using RADIUS.
+
+---
+
+### 3. Authentication Verification (Step 3)
+- **Function:** The authentication server verifies the device or user's credentials.
+- **Role:** The server commonly uses RADIUS and an appropriate EAP method to authenticate the supplicant.
+- **Examples:** The RADIUS server validates the user's certificate or other approved credentials.
+
+---
+
+### 4. Network Access Authorization (Step 4)
+- **Function:** The authenticator applies the authentication result.
+- **Role:** If authentication succeeds, the device receives authorized network access. If it fails, access is denied or restricted according to policy.
+- **Examples:** After successful authentication, the switch places the device into its authorized VLAN.
+
+---
+
+## Key Features
+
+- **Port-Based Authentication:** Controls access through switch ports or wireless access points.
+- **EAP Support:** Supports multiple authentication methods through Extensible Authentication Protocol.
+- **RADIUS Integration:** Commonly uses RADIUS to communicate with an authentication server.
+- **Dynamic VLAN Assignment:** Can assign users or devices to different VLANs based on authorization policy.
+- **Access Control:** Helps prevent unauthorized devices from accessing protected network resources.
+
+---
+
+## Why It Matters
+
+- **Network Security:** Prevents unauthorized network access.
+- **Centralized Authentication:** Allows organizations to manage access through a central authentication server.
+- **Identity-Based Access:** Network permissions can depend on the authenticated user or device.
+- **Enterprise Protection:** Helps secure corporate wired and wireless networks.
+
+---
+
+## Quick Recap (Mnemonic)
+
+- **C → R → V → A**
+  - **Connect → Request → Verify → Authorize**
+
+---
+
+# THANK YOU!
+# ~ **V1NNN22**
